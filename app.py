@@ -12,8 +12,13 @@ def dang_ky(ma_lop, ma_sv):
    item["ds_sv"].append(ma_sv)
    return True
  return False
-def xem_lop(): 
- pass 
+def xem_lop():
+ tong_hoc_phi = 0
+ for item in lop:
+  so_sv = len(item["ds_sv"])
+  print(f"{item['ma']} - {item['ten']}: {so_sv}/{item['si_so']}")
+  tong_hoc_phi += so_sv * HOC_PHI
+ print(f"Tổng học phí đã thu: {tong_hoc_phi}")
 def chuyen_lop(ma_sv, lop_cu, lop_moi): 
  pass 
 if __name__ == "__main__": 
