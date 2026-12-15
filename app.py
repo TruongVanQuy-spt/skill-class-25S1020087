@@ -18,3 +18,5 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
  pass 
 if __name__ == "__main__": 
  print("Đăng ký lớp kỹ năng")
+ print (" Đăng ký L01:",dang_ky("L01","SV01"))
+ 
